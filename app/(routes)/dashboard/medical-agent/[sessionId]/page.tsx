@@ -79,7 +79,7 @@ function MedicalVoiceAgent() {
     };
 
     // Start the agent
-    vapi.start(vapiAgentConfig);
+    vapi.start(vapiAgentConfig as any);
 
     // Event listeners
     vapi.on('call-start', () => {
